@@ -15,9 +15,11 @@ CANDIDATES = [
     "You're doing great. The towel on the floor is not. Love you, Mum x",
     "Hot water's yours till 7:15, then it's mine and I fight dirty. Love you x",
     "Dear love of my life, the toilet seat would like a word. x",
-    "Brush for two minutes, not eleven seconds. I can hear you. Love you, Dad",
+    "Brush for two minutes, not eleven seconds. I can hear you. Love you anyway, Dad x",
     "Smile, you're gorgeous. Also I used your fancy shampoo. Sorry. Not sorry. x",
 ]
+# Pick 6: an exact artefact (two minutes vs eleven seconds), a true reversal (the dad
+# is listening through the wall), and "love you anyway" carries the warmth.
 PICK = 6
 
 
